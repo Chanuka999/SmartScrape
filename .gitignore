@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Excel and data outputs
+*.xlsx
+products*.xlsx
+ebay_products*.xlsx
+walmart_products*.xlsx
+local_products*.xlsx
+comparison.xlsx
+
+# Selenium drivers
+chromedriver.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Flask/Streamlit cache
+instance/
+*.db
+
+# Logs
+*.log
